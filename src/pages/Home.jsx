@@ -1,3 +1,4 @@
+import TopBar from "../components/TopBar";
 import HeroSection from "../components/HeroSection";
 import PillStats from "../components/PillStats";
 import AccordionSection from "../components/AccordionSection";
@@ -37,6 +38,7 @@ const sections = [
 export default function Home() {
   return (
     <div className="min-h-screen bg-[#0f0f0f] text-white">
+      <TopBar />
       <HeroSection />
       <PillStats />
 

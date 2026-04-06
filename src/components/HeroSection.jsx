@@ -24,7 +24,7 @@ export default function HeroSection() {
           <p className="text-sm md:text-base uppercase tracking-[0.3em] text-cyan-400 font-mono mb-6">
             Source Code Exposé
           </p>
-          <h1 className="text-4xl sm:text-5xl md:text-7xl font-extrabold leading-[1.05] mb-6">
+          <h1 className="text-10xl sm:text-5xl md:text-7xl font-extrabold leading-[1.05] mb-6">
             <span className="bg-gradient-to-r from-cyan-400 via-purple-400 to-pink-500 bg-clip-text text-transparent">
               Claude Code
             </span>
@@ -59,7 +59,7 @@ export default function HeroSection() {
                   </div>
                 </div>
                 <div>
-                  <p className="text-[10px] uppercase tracking-[0.18em] text-white/35 font-mono">Curated by</p>
+                  <p className="text-[10px] uppercase tracking-[0.18em] text-white/35 font-mono">Follow me on</p>
                   <p className="text-sm font-semibold text-white/85 group-hover:text-white transition-colors duration-200 leading-tight">Prashant Rathi</p>
                 </div>
               </div>
